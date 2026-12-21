@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html data-page-node-id="zwGJkZddQAho657B7Jqh54" lang="zh-CN"><head data-page-node-id="ZTLyGPWPrrD0T3qP3MyzFW">
+  <meta data-page-node-id="XAgjwgVzIgajCm3gcLitsx" charset="utf-8">
+  <meta data-page-node-id="qxYoE2tdhBFKZI9VN7MZRa" name="viewport" content="width=device-width, initial-scale=1">
+  <meta data-page-node-id="7QabGZxLXG5jD2nL6CJ6NG" name="theme-color" content="#050b18">
+  <meta data-page-node-id="oIHRfySdvpWtQAciGIGaEq" name="description" content="了解六星软件的六款产品：星盘、星桥、星算、星策、星鉴、星书。覆盖星座协同仿真、天基业务管理、智能计算、自主决策、数据认知与卫星本体推理。">
+  <title data-page-node-id="sOddLLsmVJFdT5am6sOb8d" data-pnid-children="rh7umGSQQH0CMG9SBP2jVI">六星软件 · 天基智能软件产品</title>
+  <link data-page-node-id="1smI9aGgS6f6C0CuJ1ka3o" rel="preload" href="earth-orbit.webp" as="image">
+  <style data-page-node-id="sKsFavHu25ocnTi6AaTdmY" data-pnid-children="SQSUqKwrEIbbc5Dul8OTnV">
+    :root {
+      color-scheme: light;
+      --ink: #111d31;
+      --muted: #4f5e73;
+      --blue: #204fa9;
+      --night: #050b18;
+      --ice: #98caff;
+      --rule: #dbe4ef;
+      --mono: "IBM Plex Mono", "SFMono-Regular", Consolas, monospace;
+      --page: 1240px;
+      --gutter: clamp(22px, 5.55vw, 84px);
+      font-family: Inter, "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: #fff;
+      color: var(--ink);
+      font-synthesis: none;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scrollbar-gutter: stable; }
+    body { margin: 0; }
+    html:has(dialog[open]) { overflow: hidden; }
+    h1, h2, h3, p, figure { margin: 0; }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; }
+    a, button, summary { -webkit-tap-highlight-color: transparent; }
+    :focus-visible { outline: 2px solid #4989ff; outline-offset: 5px; }
+    [id] { scroll-margin-top: 24px; }
+
+    .wrap { width: min(var(--page), 100% - var(--gutter) * 2); margin-inline: auto; }
+    .skip-link { position: fixed; z-index: 5; top: 12px; left: 12px; padding: 10px 16px; background: white; color: var(--ink); transform: translateY(-150%); }
+    .skip-link:focus { transform: translateY(0); }
+    .kicker { display: flex; align-items: center; gap: 12px; font: 600 12px/1.5 var(--mono); letter-spacing: .17em; color: var(--blue); }
+    .kicker::before { content: ""; width: 21px; height: 1px; flex: 0 0 auto; background: currentColor; }
+    .text-arrow { display: inline-block; font-family: system-ui, sans-serif; font-weight: 500; font-size: 18px; line-height: 1; transition: transform .18s ease; }
+    a:hover .text-arrow, summary:hover .text-arrow, button:hover .text-arrow { transform: translateX(4px); }
+
+    .hero {
+      position: relative;
+      isolation: isolate;
+      overflow: clip;
+      min-height: 704px;
+      color: #f6f9ff;
+      background: var(--night);
+    }
+    .hero-media { position: absolute; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+    .hero-media img {
+      position: absolute;
+      inset: -9% -2% auto auto;
+      display: block;
+      width: min(1180px, 88%);
+      height: 120%;
+      object-fit: cover;
+      object-position: 56% 53%;
+      transform: rotate(-12deg) translate(4%, 8%);
+      filter: saturate(.84) hue-rotate(8deg);
+    }
+    .hero-media::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(90deg, #050b18 1%, #050b18 16%, rgba(5,11,24,.96) 24%, rgba(5,11,24,.68) 41%, rgba(5,11,24,.18) 68%, rgba(5,11,24,.06) 100%),
+        linear-gradient(180deg, #060c19 0%, rgba(6,12,25,.33) 24%, rgba(6,12,25,.06) 56%, #050b18 100%),
+        radial-gradient(ellipse at 74% 57%, rgba(33, 65, 140, .18), rgba(4, 12, 27, .58) 76%);
+    }
+    .site-header { position: relative; z-index: 2; }
+    .header-inner { display: flex; min-height: 85px; align-items: center; justify-content: space-between; gap: 30px; border-bottom: 1px solid rgba(171,193,232,.2); }
+    .brand { display: inline-flex; align-items: center; gap: 12px; flex: 0 0 auto; }
+    .brand-symbol { display: inline-block; position: relative; width: 36px; height: 36px; color: #91c3ff; }
+    .brand-symbol::before, .brand-symbol::after { content: ""; position: absolute; inset: 8px 2px; border: 1px solid currentColor; border-radius: 50%; transform: rotate(-42deg); }
+    .brand-symbol::after { transform: rotate(42deg); opacity: .62; }
+    .brand-symbol i { position: absolute; inset: 14px; background: #c0e0ff; transform: rotate(45deg); }
+    .brand-text strong, .brand-text small { display: block; }
+    .brand-text strong { color: #f6f9ff; font-size: 18px; font-weight: 700; line-height: 1.2; letter-spacing: .075em; }
+    .brand-text small { margin-top: 5px; color: #aac0df; font: 600 8px/1 var(--mono); letter-spacing: .16em; }
+    .site-header .brand-text small { font-family: inherit; font-size: 12px; font-weight: 400; line-height: 1.35; letter-spacing: .02em; }
+    .desktop-nav { display: flex; height: 84px; gap: clamp(24px, 3.15vw, 50px); align-items: stretch; }
+    .desktop-nav a { position: relative; display: flex; align-items: center; min-height: 44px; color: #c2cee1; font-size: 14px; }
+    .desktop-nav a:hover, .desktop-nav a:focus-visible { color: white; }
+    .desktop-nav a:first-child { color: white; }
+    .desktop-nav a:first-child::after { content: ""; position: absolute; height: 2px; inset: auto 0 -1px; background: #89bcff; }
+    .mobile-nav { display: none; }
+
+    .hero-copy { padding-top: 111px; padding-bottom: 103px; }
+    .hero-copy .kicker { color: #9dc7ff; }
+    .hero-copy h1 { margin-top: 23px; font-size: clamp(64px, 7.05vw, 103px); font-weight: 750; line-height: 1.12; letter-spacing: -.045em; }
+    .hero-copy h1 span { display: block; margin-top: 14px; font-size: clamp(34px, 4.18vw, 61px); color: #c7dfff; line-height: 1.2; letter-spacing: -.038em; }
+    .hero-copy p { max-width: 565px; margin-top: 25px; font-size: 16px; line-height: 1.95; color: #c3cfe1; text-wrap: pretty; }
+    .hero-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 26px; margin-top: 32px; }
+    .primary-cta { display: inline-flex; align-items: center; justify-content: center; gap: 24px; min-height: 51px; padding: 0 20px; background: #b4d4ff; color: #091d38; font-size: 14px; font-weight: 750; transition: background .18s ease; }
+    .primary-cta:hover { background: #d1e5ff; }
+    .secondary-cta { display: inline-flex; align-items: center; gap: 11px; min-height: 44px; color: #e4edfc; font-size: 14px; transition: color .18s ease; }
+    .secondary-cta:hover { color: #aad0ff; }
+    .secondary-cta .text-arrow { font-size: 16px; }
+    .hero-foot { position: absolute; inset: auto 0 0; }
+    .hero-foot .wrap { min-height: 55px; display: flex; align-items: center; justify-content: space-between; gap: 10px; border-top: 1px solid rgba(171,193,232,.21); }
+    .hero-foot a { display: inline-flex; min-height: 44px; align-items: center; gap: 10px; color: #c4d2e8; font-size: 12px; }
+    .hero-foot a:hover { color: #fff; }
+    .scroll-icon { display: grid; place-items: center; width: 20px; height: 20px; border: 1px solid #6581a9; border-radius: 50%; line-height: 1; }
+    .hero-caption { display: flex; align-items: center; gap: 9px; color: #b0c0d7; font-size: 11px; letter-spacing: .07em; }
+    .hero-caption::before { content: ""; width: 5px; height: 5px; background: #98caff; transform: rotate(45deg); }
+
+    .products { padding-block: 88px 104px; background: linear-gradient(180deg, #fff 27%, #f5f8fc 100%); }
+    .section-head { display: grid; grid-template-columns: 1fr minmax(230px, 340px); align-items: end; gap: 25px; margin-bottom: 38px; }
+    .section-head h2 { margin-top: 13px; font-size: clamp(34px, 4.12vw, 59px); font-weight: 750; line-height: 1.22; letter-spacing: -.045em; }
+    .section-head > p { color: var(--muted); font-size: 15px; line-height: 1.85; padding-bottom: 3px; }
+    .product-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+    .product { position: relative; display: flex; flex-direction: column; min-width: 0; padding: 27px 28px 21px; min-height: 266px; border: 1px solid #dce6f2; background: #fff; transition: border-color .2s ease, box-shadow .2s ease; }
+    .product:hover, .product:focus-within, .product:target { border-color: #9eb9e5; box-shadow: 0 10px 26px rgba(24, 55, 115, .07); }
+    .product::before { position: absolute; inset: 0 auto auto 0; width: 31px; height: 1px; background: #3a68bb; content: ""; }
+    .product-icon { display: grid; width: 52px; height: 52px; color: #275ab3; background: #edf4ff; place-items: center; margin-bottom: 15px; }
+    .glyph { --s: 1px solid currentColor; position: relative; display: block; width: 30px; height: 30px; }
+    .glyph::before, .glyph::after, .glyph i { content: ""; display: block; position: absolute; }
+    .orbit::before, .orbit::after { inset: 7px 1px; border: var(--s); border-radius: 50%; transform: rotate(-43deg); }
+    .orbit::after { transform: rotate(43deg); }
+    .orbit i { inset: 13px; background: currentColor; border-radius: 50%; }
+    .bridge { background: linear-gradient(currentColor,currentColor) 50% 50% / 18px 1px no-repeat; }
+    .bridge::before, .bridge::after { width: 10px; height: 10px; top: 10px; background: #edf4ff; border: var(--s); transform: rotate(45deg); }
+    .bridge::before { left: 1px; }
+    .bridge::after { right: 1px; }
+    .bridge i { inset: 5px 14px; border-block: var(--s); }
+    .compute { background: repeating-linear-gradient(90deg,transparent 0 3px,currentColor 3px 4px,transparent 4px 6px) 50% 50% / 22px 29px no-repeat; }
+    .compute::before { inset: 4px; border: var(--s); background: #edf4ff; }
+    .compute::after { inset: 9px; border: var(--s); }
+    .compute i { inset: 13px; background: currentColor; }
+    .decision::before { inset: 6px; border: var(--s); transform: rotate(45deg); }
+    .decision::after { inset: 10px; border: var(--s); transform: rotate(45deg); }
+    .decision i { inset: 13px; background: currentColor; transform: rotate(45deg); }
+    .vision::before { inset: 4px; border: var(--s); border-radius: 50%; }
+    .vision::after { inset: 10px; border: var(--s); border-radius: 50%; }
+    .vision i { inset: 0; background: linear-gradient(currentColor,currentColor) center / 1px 100% no-repeat, linear-gradient(currentColor,currentColor) center / 100% 1px no-repeat; }
+    .graph { background: linear-gradient(currentColor,currentColor) 50% 50% / 1px 15px no-repeat; }
+    .graph::before { inset: 3px 11px 19px; border: var(--s); border-radius: 50%; background: #edf4ff; }
+    .graph::after { width: 8px; height: 8px; bottom: 2px; left: 3px; border: var(--s); border-radius: 50%; background: #edf4ff; box-shadow: 16px 0 0 -1px #edf4ff, 16px 0 0 0 currentColor; }
+    .graph i { inset: 16px 7px 9px; border: var(--s); border-bottom: 0; }
+    .product h3 { font-size: 29px; line-height: 1.25; letter-spacing: .025em; }
+    .product-role { margin-top: 5px; color: var(--blue); font-size: 13px; font-weight: 700; line-height: 1.55; }
+    .product-blurb { margin-top: 12px; margin-bottom: 11px; color: var(--muted); font-size: 14px; line-height: 1.72; }
+    .product-more { margin-top: auto; }
+    summary { list-style: none; cursor: pointer; }
+    summary::-webkit-details-marker { display: none; }
+    .product-more summary, .product-trigger { display: inline-flex; min-height: 44px; align-items: center; gap: 10px; padding: 0; border: 0; background: transparent; color: var(--blue); font-size: 13px; font-weight: 700; cursor: pointer; }
+    .product-more summary:hover, .product-trigger:hover { color: #102e6a; }
+    .product-trigger { align-self: flex-start; margin-top: auto; }
+    .product-more[open] summary .text-arrow { transform: rotate(90deg); }
+    .product-detail { color: #33445c; font-size: 15px; line-height: 1.9; }
+    .product-detail ul { display: grid; gap: 10px; margin: 16px 0 0; padding-left: 1.2em; }
+    .product-detail li::marker { color: #3764b7; }
+    .product-more .product-detail { margin-top: 8px; border-top: 1px solid var(--rule); padding-top: 13px; }
+
+    .capabilities { padding-block: 94px 105px; color: #f4f8ff; background: radial-gradient(ellipse at 79% 2%, #172d52, #0a1428 55%, #080f1f 100%); }
+    .capabilities .kicker { color: #a4caff; }
+    .capabilities .section-head p { color: #bbcae1; }
+    .cap-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-block: 1px solid #39506f; }
+    .cap-item { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; padding: 25px 24px 26px; }
+    .cap-item:first-child { padding-left: 0; }
+    .cap-item + .cap-item { border-left: 1px solid #39506f; }
+    .cap-item h3 { font-size: 21px; letter-spacing: -.025em; }
+    .cap-item p { margin-bottom: auto; color: #bbcae1; font-size: 14px; line-height: 1.8; }
+    .cap-links { display: flex; align-items: center; flex-wrap: wrap; gap: 0 8px; color: #a8ceff; font-size: 13px; }
+    .cap-links a { display: inline-flex; align-items: center; min-width: 32px; min-height: 32px; text-decoration: underline; text-underline-offset: 3px; }
+    .cap-links a:hover { color: #fff; }
+    .site-footer { color: #bbcae1; background: #050b18; }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 18px 28px; min-height: 102px; padding-block: 22px; }
+    .footer-links { display: flex; align-items: center; flex-wrap: wrap; gap: 7px 26px; font-size: 12px; }
+    .footer-links a { display: inline-flex; align-items: center; min-height: 44px; }
+    .footer-links a:hover { color: white; }
+
+    .product-dialog { inset: 0; width: min(600px, calc(100% - 32px)); max-width: none; max-height: calc(100% - 32px); margin: auto; padding: 0; border: 1px solid #b8cce8; background: #fff; color: var(--ink); box-shadow: 0 22px 75px rgba(2, 12, 30, .26); }
+    .product-dialog::backdrop { background: rgba(1, 9, 23, .74); }
+    .dialog-panel { padding: clamp(24px, 4vw, 42px); }
+    .dialog-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+    .dialog-header h2 { font-size: 38px; line-height: 1.2; }
+    .dialog-close { flex: 0 0 auto; display: grid; place-items: center; width: 44px; height: 44px; padding: 0 0 3px; border: 1px solid #d7e1f0; background: #f3f7fc; color: #1f4d9f; font: 400 28px/1 system-ui, sans-serif; cursor: pointer; }
+    .dialog-close:hover { background: #e2edff; }
+    .dialog-role { margin: 8px 0 19px; padding-bottom: 17px; border-bottom: 1px solid var(--rule); color: var(--blue); font-size: 15px; font-weight: 700; }
+
+    @media (min-width: 1560px) {
+      .hero-media img { right: max(-2%, (100vw - 1680px) / 2); }
+    }
+    @media (max-width: 1020px) {
+      .hero-copy { padding-top: 105px; }
+      .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .cap-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .cap-item:nth-child(3) { padding-left: 0; border-left: 0; }
+      .cap-item:nth-child(n+3) { border-top: 1px solid #39506f; }
+    }
+    @media (max-width: 680px) {
+      html { scrollbar-gutter: auto; }
+      .hero { min-height: 670px; }
+      .hero-media img { inset: auto -25% 1% auto; width: 148%; height: 77%; transform: rotate(-13deg); object-position: 60% 58%; }
+      .hero-media::after { background: linear-gradient(180deg,#050b18 10%,rgba(5,11,24,.92) 24%,rgba(5,11,24,.63) 52%,rgba(5,11,24,.35) 68%,#050b18 98%), linear-gradient(90deg,rgba(5,11,24,.68),rgba(5,11,24,.08)); }
+      .header-inner { min-height: 68px; gap: 14px; }
+      .brand { gap: 7px; }
+      .brand-symbol { transform: scale(.9); }
+      .brand-text strong { font-size: 16px; }
+      .site-header .brand-text small { font-size: 11px; }
+      .desktop-nav { display: none; }
+      .mobile-nav { display: block; }
+      .mobile-nav summary { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; color: #e4edfc; font-size: 13px; }
+      .menu-icon { position: relative; width: 15px; height: 11px; border-block: 1px solid currentColor; }
+      .menu-icon::after { content: ""; position: absolute; inset: 4px 0 auto; height: 1px; background: currentColor; }
+      .mobile-nav nav { position: absolute; inset: calc(100% - 1px) var(--gutter) auto; display: grid; background: #0e1b33; border: 1px solid #3b5374; padding: 6px 14px; box-shadow: 0 12px 35px rgba(0,0,0,.25); }
+      .mobile-nav nav a { display: flex; align-items: center; min-height: 46px; color: #e4edfc; font-size: 14px; }
+      .mobile-nav nav a + a { border-top: 1px solid #304660; }
+      .hero-copy { padding-top: 79px; padding-bottom: 115px; }
+      .hero-copy h1 { margin-top: 20px; font-size: clamp(53px, 11vw, 65px); }
+      .hero-copy h1 span { margin-top: 13px; font-size: clamp(29px, 7.3vw, 44px); }
+      .hero-copy p { margin-top: 22px; max-width: 490px; font-size: 15px; }
+      .hero-actions { margin-top: 24px; gap: 6px 18px; }
+      .primary-cta { min-height: 47px; gap: 14px; padding-inline: 14px; }
+      .hero-foot .wrap { min-height: 47px; }
+      .hero-caption { font-size: 10px; }
+      .section-head { grid-template-columns: 1fr; gap: 11px; margin-bottom: 27px; }
+      .section-head h2 { margin-top: 10px; }
+      .section-head > p { font-size: 14px; }
+      .products, .capabilities { padding-block: 64px 70px; }
+      .product-grid { grid-template-columns: 1fr; gap: 13px; }
+      .product { min-height: auto; padding: 21px 21px 12px; }
+      .product-icon { margin-bottom: 13px; }
+      .product h3 { font-size: 27px; }
+      .cap-item { padding: 20px 15px 22px; }
+      .cap-item h3 { font-size: 18px; }
+      .cap-item p { font-size: 13px; }
+      .footer-inner { gap: 6px 24px; }
+    }
+    @media (max-width: 359px) {
+      .hero-copy h1 span { font-size: 27px; }
+      .hero-actions { gap: 5px 14px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body data-page-node-id="MrPfDjMnFS3PWQb5ejxcaF">
+  <a data-page-node-id="cVMheQeMNnsB4jznHVJh1E" class="skip-link" href="#content">跳转至主要内容</a>
+  <main data-page-node-id="rHP2FOCvgw9q5DalNcaMA9" id="content" tabindex="-1">
+    <section data-page-node-id="tIS3F54aslsTFGFlXqm9z8" class="hero" id="top" aria-labelledby="page-title">
+      <div data-page-node-id="XI4FB6UXccA2tJyCuyBfmP" class="hero-media" aria-hidden="true"><img data-page-node-id="hp3bovOl5WirnSNqrMXUrE" src="earth-orbit.webp" width="1041" height="693" alt="" fetchpriority="high" decoding="sync"></div>
+      <header data-page-node-id="lCprV2jINjeSCN8zj0Zvpz" class="site-header" id="site-header" tabindex="-1">
+        <div data-page-node-id="ZsAqEqCyZnaz2Yia2dUCLk" class="header-inner wrap">
+          <a data-page-node-id="tRIQ9XDEzQWZmKe9Tfes5P" class="brand" href="#top" aria-label="天基智能计算实验室，中国科学院微小卫星创新研究院，回到首页">
+            
+            <span data-page-node-id="EsUFNI4eGSN0h9e4FIUms0" class="brand-text"><strong data-page-node-id="Fdz6tmQuRee9VyGqW6h8xN">天基智能计算实验室</strong><small data-page-node-id="TBndEgmakPjzxtEqUmKSt0">中国科学院微小卫星创新研究院</small></span>
+          </a>
+          <nav data-page-node-id="fOdAOgUGxvu5RL2DDXW35D" class="desktop-nav" aria-label="主导航">
+            <a data-page-node-id="N6F37dkpEIlHDDXamv0gtk" href="#top">首页</a>
+            <a data-page-node-id="EgFO6SFgFDkf3XeL9TxGm0" href="#products">软件产品</a>
+            <a data-page-node-id="qJbI3A0vXLXWCM6lElnYla" href="#capabilities">能力覆盖</a>
+          </nav>
+          <details data-page-node-id="Vid7YxFkstOxKZu6jfc69T" class="mobile-nav">
+            <summary data-page-node-id="1vopGvBk6pQNdmFitmyLd1"><span data-page-node-id="o96JOkjdhCFZSWKcGgD9DD" class="menu-icon" aria-hidden="true"></span>菜单</summary>
+            <nav data-page-node-id="xgUHIdou9gP9q4128fKclW" aria-label="主导航">
+              <a data-page-node-id="YUJkd9Q1XGCPd1xjouuLQr" href="#top">首页</a>
+              <a data-page-node-id="8BbE2GaT44JWF4kmOTdGWp" href="#products">软件产品</a>
+              <a data-page-node-id="TeBOuhHoY4LXXythFbMkmF" href="#capabilities">能力覆盖</a>
+            </nav>
+          </details>
+        </div>
+      </header>
+
+      <div data-page-node-id="huicofNcaTHRwK6cCCXZSB" class="hero-copy wrap">
+        <div data-page-node-id="dlgyvUKV2pBkvgG2LhQy2K" class="kicker" lang="en">SIX-STAR SOFTWARE</div>
+        <h1 data-page-node-id="jslpjhqqrheIrybF1G20hI" id="page-title">六星软件<span data-page-node-id="9uvFtn7OuObKF3tHeobWol">从星座仿真到在轨智能</span></h1>
+        <p data-page-node-id="gdEi7gKdTqyfVFqrh5BVWx">面向天基任务的六款软件，覆盖星座协同仿真、业务管理、智能计算、自主决策、数据认知与卫星本体推理。</p>
+        <div data-page-node-id="Ib03QSAezlND9rrF5xHweL" class="hero-actions">
+          <a data-page-node-id="2I2vmZZemh17P7KyWhrmIU" class="primary-cta" href="#products">查看软件产品 <span data-page-node-id="7EuURYtuYJrnKtNxCns5u1" class="text-arrow" aria-hidden="true">→</span></a>
+          <a data-page-node-id="r8fiRwR654nGfFbsHklCTQ" class="secondary-cta" href="#capabilities">了解能力覆盖 <span data-page-node-id="8B8FZgEWjm6oCiKhY30NGi" class="text-arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <div data-page-node-id="dCqoG34B3JrnjvvtznoA9E" class="hero-foot">
+        <div data-page-node-id="SjVKWf7iVqbuMcqRPqfqoD" class="wrap">
+          <a data-page-node-id="JGfIzvbKiR14B1ZBbxGA0Q" href="#products"><span data-page-node-id="EoHZuXItGunzNUGWFNElik" class="scroll-icon" aria-hidden="true">↓</span> 查看产品概览</a>
+          <span data-page-node-id="ewXzlo0HAjNk5NYyJ7town" class="hero-caption">地球夜侧 · NASA</span>
+        </div>
+      </div>
+    </section>
+
+    <section data-page-node-id="zBJgnIIgQnZ11REIV3m4CA" class="products" id="products" aria-labelledby="products-title" tabindex="-1">
+      <div data-page-node-id="hT9ht6gKL3PHraUERFp8zv" class="wrap">
+        <header data-page-node-id="jS5JvydpFTv3s5c2D72UzB" class="section-head">
+          <div data-page-node-id="80hOoFOahIGPaAgqGhZCYP"><div data-page-node-id="6ER9sxZBllXag4Zx2JWry1" class="kicker" lang="en">SOFTWARE PORTFOLIO</div><h2 data-page-node-id="KacBQUTgrw3eIgYFyQHt0B" id="products-title">软件产品</h2></div>
+          <p data-page-node-id="s54z7kOH6sOSwtwMtHAN4V">了解六款软件各自的定位、功能与应用场景。</p>
+        </header>
+        <div data-page-node-id="DDlhCECLoMq1QnurrAyG7J" class="product-grid">
+          <article data-page-node-id="VneALV2chQMvDnjAFqTSAr" class="product" id="xingpan" aria-labelledby="xingpan-title" tabindex="-1">
+            <span data-page-node-id="avjUpMwzs3MCPhpJvxHcMc" class="product-icon" aria-hidden="true"><span data-page-node-id="QDCVMf7R5WAaIyWTGelIV6" class="glyph orbit"><i data-page-node-id="HZ23jfdQ4xADWY60qjkjsB"></i></span></span>
+            <h3 data-page-node-id="HtUlnBhNGNdVxRXI0I5KYR" id="xingpan-title">星盘</h3>
+            <p data-page-node-id="7D3SqhGM87PzdLRlQi7dmA" class="product-role">星座协同仿真世界模型</p>
+            <p data-page-node-id="RwpLVqrjYxqsMO2JHHBCTj" class="product-blurb">构建单星、星座到天地场景的数实协同仿真环境，支持任务效能评估与算法验证。</p>
+            <details data-page-node-id="4yJOOI1uIPHCVhbNCoixEo" class="product-more">
+              <summary data-page-node-id="lGtDAWXTFN91lI6kxGSfLp" aria-label="查看星盘详情">查看详情 <span data-page-node-id="z2acVDewQ2t9YxZ3hiCChS" class="text-arrow" aria-hidden="true">→</span></summary>
+              <div data-page-node-id="C8ZQzWDtbt8JawBM6TxZCE" class="product-detail">
+                <p data-page-node-id="uuEuwc4H8HgEox5fnLsro1">星盘采用插件式、可扩展的架构，支持「单星—星座—天地」数实协同仿真。</p>
+                <ul data-page-node-id="e4Fw3G3T0FfC0lv1bJ8UmB"><li data-page-node-id="LY9X1BIcfZtsNoqyjG8t3i">开展任务级大规模星座效能仿真。</li><li data-page-node-id="dpUBuHNICHTSIjqZCDeDzi">支持在仿真环境中训练和验证算法。</li><li data-page-node-id="vpsZDEtbEApOqpZFRw1sZH">支持数字仿真与实物结合的测试验证。</li></ul>
+              </div>
+            </details>
+          </article>
+          <article data-page-node-id="M5YsttIDDV3dV00B0SiusY" class="product" id="xingqiao" aria-labelledby="xingqiao-title" tabindex="-1">
+            <span data-page-node-id="12hmHaCwlEnrnPbSTAEvCe" class="product-icon" aria-hidden="true"><span data-page-node-id="b9aOT8SAcdYz2cCwzHTI8W" class="glyph bridge"><i data-page-node-id="OAj7wbBWCBDrN9bnCmCgZn"></i></span></span>
+            <h3 data-page-node-id="yo8Oe3iEWsAlZLOset03sc" id="xingqiao-title">星桥</h3>
+            <p data-page-node-id="xkwYHHsYwZzy6Spk9IfvmX" class="product-role">业务管理平台</p>
+            <p data-page-node-id="clDXMmzzvRM2edZhYjE6h2" class="product-blurb">面向天基边缘微云计算，支持星载算法快速集成和跨星业务协同。</p>
+            <details data-page-node-id="fn0PWI2Q9s0r1v0Gk8XItU" class="product-more">
+              <summary data-page-node-id="ZxTi2713TKb1WOoCCDgLfS" aria-label="查看星桥详情">查看详情 <span data-page-node-id="8uTGvG3i1JwDqbeHH0fTwa" class="text-arrow" aria-hidden="true">→</span></summary>
+              <div data-page-node-id="Z4CiIV3T0VaAufYLRaDm3A" class="product-detail">
+                <p data-page-node-id="SUOOXjxcFj89z2yNJab04N">星桥面向天基边缘微云计算，提供星载算法开发范式。</p>
+                <ul data-page-node-id="47rzv9wWFgawrRfgKHpj52">
+                  <li data-page-node-id="Dhn1FfDj39IudXVfwEA9hU">支持星载算法快速集成。</li>
+                  <li data-page-node-id="o2VtqM3Pao6rIFOFZjBdnu">支持业务功能管理与业务资源分配。</li>
+                  <li data-page-node-id="HrgA6sW3fOvCSkZEVbv8st">支持跨星业务协同。</li>
+                </ul>
+              </div>
+            </details>
+          </article>
+          <article data-page-node-id="GVBAgA3iECMJQYsUqQpIm3" class="product" id="xingsuan" aria-labelledby="xingsuan-title" tabindex="-1">
+            <span data-page-node-id="xBJI28WpvpAy1bJJRnucEG" class="product-icon" aria-hidden="true"><span data-page-node-id="k7mDq5pQYSkAdyG4MegTKy" class="glyph compute"><i data-page-node-id="B2mR3bqVpVNAWaNupx4ZDB"></i></span></span>
+            <h3 data-page-node-id="oBGADlFw3MV7VayE8ed4Hr" id="xingsuan-title">星算</h3>
+            <p data-page-node-id="gdiGPL7F6H9ybt66iNNELH" class="product-role">智能计算平台</p>
+            <p data-page-node-id="yy6caX9a4PIMKMrH6auXqp" class="product-blurb">面向天基高性能信息处理，提供异构、可扩展的云原生计算能力。</p>
+            <details data-page-node-id="nCIuEGHvAm7oWoi3hfBU3g" class="product-more">
+              <summary data-page-node-id="AGrU2bI3Y5Zn6fBEAurbXb" aria-label="查看星算详情">查看详情 <span data-page-node-id="jfNt8h8fmGdTQVEKXDtd8C" class="text-arrow" aria-hidden="true">→</span></summary>
+              <div data-page-node-id="EXbabhCk4EjVFaZ8glswL6" class="product-detail">
+                <p data-page-node-id="w7wslCBLvmTLMdi3EctChy">星算面向天基高性能信息处理，为应用提供计算环境和信息接口。</p>
+                <ul data-page-node-id="mKPKBKFCsbHFUGEsditQ8W"><li data-page-node-id="CGSIYDRpfdWC1cUjeZqBBk">支持异构、可扩展的云原生计算。</li><li data-page-node-id="8BOGDq9VWJKsdPUBvpcvJC">提供统一软件运行环境。</li><li data-page-node-id="PQ1U9EGjLIiMjftV2NjGrb">提供网络化信息接口。</li></ul>
+              </div>
+            </details>
+          </article>
+          <article data-page-node-id="4BIyUZ8lFbkEzTSnA1M1Ao" class="product" id="xingce" aria-labelledby="xingce-title" tabindex="-1">
+            <span data-page-node-id="JxGw07XgIJffTH5E2aF2Fz" class="product-icon" aria-hidden="true"><span data-page-node-id="RuHWmGUZkHnyoYsvXRXdlO" class="glyph decision"><i data-page-node-id="Z4FUNm0WCi1ifT92mm2h9r"></i></span></span>
+            <h3 data-page-node-id="iyjGPVNSq04I9Grv3RLTYu" id="xingce-title">星策</h3>
+            <p data-page-node-id="O3RTQwWPuytIN6dIK3Mq6U" class="product-role">自主决策智能体</p>
+            <p data-page-node-id="5WDJvs7GRD968nvLMbujnx" class="product-blurb">以可扩展模型和协同决策框架，支持天基智能体协同与在轨演进。</p>
+            <details data-page-node-id="X9P5GfcGxT3syWI1khKCam" class="product-more">
+              <summary data-page-node-id="h0CnKvRKDNy9Pb4W4J95VR" aria-label="查看星策详情">查看详情 <span data-page-node-id="EZzl9tbmrF8TF5k4cWSwZ7" class="text-arrow" aria-hidden="true">→</span></summary>
+              <div data-page-node-id="S8ORrm1BhpIKrhrgMqUgDl" class="product-detail">
+                <p data-page-node-id="uBQKxc39kjeEgOYLHbPCRk">星策提供可扩展模型与协同决策框架，支持天基智能体自主决策。</p>
+                <ul data-page-node-id="QdBCQJ2V4wkICBVwxCSdnN"><li data-page-node-id="G2Yxh1rP8XCgawGuMUv1w2">支持天基智能体协同决策。</li><li data-page-node-id="6yuWGE4hSzIHrGYcS9acgo">支持算法与模型的动态优化匹配。</li><li data-page-node-id="o7wKZOuFBpcIv5HRghwt2N">支持在轨自主迭代演进。</li></ul>
+              </div>
+            </details>
+          </article>
+          <article data-page-node-id="Dp36Z3bGWY2GOejOkNGvRe" class="product" id="xingjian" aria-labelledby="xingjian-title" tabindex="-1">
+            <span data-page-node-id="bmdWewvCZyGAqgUgJGM332" class="product-icon" aria-hidden="true"><span data-page-node-id="Vug8oCeeZdioTWK3YYYmiI" class="glyph vision"><i data-page-node-id="gBK518b8FzNGNXP3f9hXo6"></i></span></span>
+            <h3 data-page-node-id="TTBrNx5yrZOE1aXXU86qoM" id="xingjian-title">星鉴</h3>
+            <p data-page-node-id="QP0CCK8rKKQ84pjc2tCffA" class="product-role">数据认知模型</p>
+            <p data-page-node-id="GCoUYcIPyWZHpeQcPW7D2W" class="product-blurb">研究多源探测数据在轨融合与智能识别方法，面向目标精细识别。</p>
+            <details data-page-node-id="6uIV6egZOs3VzGBiPfQ8le" class="product-more">
+              <summary data-page-node-id="VMtdmEYICwDF79wb8OyiJj" aria-label="查看星鉴详情">查看详情 <span data-page-node-id="AzqQcKuJYqlfquIPkbGFHa" class="text-arrow" aria-hidden="true">→</span></summary>
+              <div data-page-node-id="dQ13ddFPKXTSfP8EcuGGGf" class="product-detail">
+                <p data-page-node-id="Cs8SZODeF3PJ5M71U7oEV6">星鉴研究多源探测数据的在轨融合与智能识别方法，目标是实现精细识别。</p>
+                <ul data-page-node-id="lBzbh2N6masbETC4Wn084x">
+                  <li data-page-node-id="e8pCeKcC4JtNrufeIC20Gd">多源数据特征提取。</li>
+                  <li data-page-node-id="p7u7iqpo9pwwksy4zxsbd5">多源数据融合关联。</li>
+                  <li data-page-node-id="qMiC04VDRzz4kMEnH9Q88B">跨时空断续数据目标匹配。</li>
+                </ul>
+              </div>
+            </details>
+          </article>
+          <article data-page-node-id="E6cQwlT5m4CDq8MW7fSUQQ" class="product" id="xingshu" aria-labelledby="xingshu-title" tabindex="-1">
+            <span data-page-node-id="mWNyQXrvNLbfniH1n80lRA" class="product-icon" aria-hidden="true"><span data-page-node-id="MKv9a7w9SkAbQhtvLC8oLZ" class="glyph graph"><i data-page-node-id="qFPBQ9Ye6XPG2d378pd0LB"></i></span></span>
+            <h3 data-page-node-id="NmdV8wazFOsryefEOUN2PD" id="xingshu-title">星书</h3>
+            <p data-page-node-id="BTtY32d6bwhBlkMzRMdvkV" class="product-role">卫星本体构建与推理平台</p>
+            <p data-page-node-id="Nw2L8KsQwG03rN5QF4FtYw" class="product-blurb">统一描述卫星、载荷、观测目标和任务，结合实时遥测开展规则推理。</p>
+            <details data-page-node-id="UcUEsIG2v29wbqMX5Y3GdQ" class="product-more">
+              <summary data-page-node-id="yx4HGMcdvPGGV1OyrR08XX" aria-label="查看星书详情">查看详情 <span data-page-node-id="ifIDfaYeBHW7NZanSC3fVW" class="text-arrow" aria-hidden="true">→</span></summary>
+              <div data-page-node-id="dfgUPSC6j8ThEyMUb64z7M" class="product-detail">
+                <p data-page-node-id="5lhJAg1VPuF2FGASS1h1b4">星书涵盖卫星、载荷、观测目标和任务领域本体，统一描述实体的属性、关系和规则。</p>
+                <ul data-page-node-id="h21hW6svzCdsqJatF3fck5"><li data-page-node-id="9dEi54IGLCmbJ12kfFa80n">支持本体编辑、语义校验和版本发布。</li><li data-page-node-id="7IAHm69oTilkVjQWKI7hMV">将实时遥测与规则推理结合，支持卫星态势感知。</li><li data-page-node-id="2eARraSwnihvZ6B9Q4rklJ">支持目标可见性预报和观测任务规划。</li></ul>
+              </div>
+            </details>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section data-page-node-id="M4a9owl3M2XvopNrvnQk41" class="capabilities" id="capabilities" aria-labelledby="capabilities-title" tabindex="-1">
+      <div data-page-node-id="gFOcNCF4mbGTdmlvmuZQhh" class="wrap">
+        <header data-page-node-id="xyDn88DuELYHBlqHBvgYq7" class="section-head">
+          <div data-page-node-id="s0F3iu0RXX2BLBOLlPHIib"><div data-page-node-id="NTRu0n9kL1ARCfQO41kdA3" class="kicker" lang="en">CAPABILITIES</div><h2 data-page-node-id="Ey2f4gMiAI2FwcVOHD3gxQ" id="capabilities-title">能力覆盖</h2></div>
+          <p data-page-node-id="DHMMZw5BWIQHvphnu0vo6s">按任务需求查找对应产品。</p>
+        </header>
+        <div data-page-node-id="Dt3DF3uM7MKjAQX3lPifRK" class="cap-grid">
+          <article data-page-node-id="YVbjhv4U4n0YCPMyMfHoe2" class="cap-item">
+            <h3 data-page-node-id="OX3gzCgKr6oVayz9qiUEqV">仿真与验证</h3>
+            <p data-page-node-id="cQCeNbXd8l4WbaCxYZ1yne">评估星座任务效能，开展算法训练与数实结合测试。</p>
+            <div data-page-node-id="nLe6QHikwd2P214zAp42oh" class="cap-links"><a data-page-node-id="xQsajczLFLmPI5nhgVrfER" href="#xingpan">星盘</a></div>
+          </article>
+          <article data-page-node-id="paTBD0HlvRxI1eboyxfb8j" class="cap-item">
+            <h3 data-page-node-id="h17nAuC9QRETLGH5dS8fyp">业务与运行</h3>
+            <p data-page-node-id="j8fcIsfx6wZUlp11gF0Knq">集成星载算法，管理业务与资源，提供异构计算环境。</p>
+            <div data-page-node-id="oflEBzZh3SX2XQW4Ycoesa" class="cap-links"><a data-page-node-id="KPEJT2NHxUWdCyYir9D5iO" href="#xingqiao">星桥</a><span data-page-node-id="5Wk0VKpoxzBJ6MYN7plaTG" aria-hidden="true">·</span><a data-page-node-id="cSweXDRjCmWQMMGvbD9eB1" href="#xingsuan">星算</a></div>
+          </article>
+          <article data-page-node-id="8JpZSszofwiqhIAwFHhziV" class="cap-item">
+            <h3 data-page-node-id="yRfDTFwqzlUGaT3uSbJenL">决策与认知</h3>
+            <p data-page-node-id="9hC0cao6RCzFOwzCJ6uvPh">支持天基智能体协同决策，研究多源数据融合与目标精细识别方法。</p>
+            <div data-page-node-id="RY3rZlS5dUsKY4YHy1dpOm" class="cap-links"><a data-page-node-id="WUspwaAuN8CNQgFCFCvFWn" href="#xingce">星策</a><span data-page-node-id="A1btmw6ypNAbQ2uaaQgiFj" aria-hidden="true">·</span><a data-page-node-id="vkzKvSroyhmF5uBLLQ6b9a" href="#xingjian">星鉴</a></div>
+          </article>
+          <article data-page-node-id="K7jpY76E5iXYybH0qrzBlr" class="cap-item">
+            <h3 data-page-node-id="xZpA4VImKQeObrYsDVphFi">本体与推理</h3>
+            <p data-page-node-id="K3ZJguupxD7xU4EAW6KT8K">以卫星领域本体与规则推理支持卫星态势感知、目标可见性预报和观测任务规划。</p>
+            <div data-page-node-id="UDFeEg1TxalNyTFxwJEswS" class="cap-links"><a data-page-node-id="GH9LFgMj1Mw4mbgHszZZ4M" href="#xingshu">星书</a></div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer data-page-node-id="yEScMyJhj48Hoqmh2dMykN" class="site-footer">
+    <div data-page-node-id="REAHvowWSft9KVVBi5RU3j" class="wrap footer-inner">
+      <a data-page-node-id="ZMkHAQQVHcl8WlrOjNsKv3" class="brand" href="#top" aria-label="六星软件，回到首页">
+        <span data-page-node-id="Ym8lFBDH8To1rynYkO6HlZ" class="brand-symbol" aria-hidden="true"><i data-page-node-id="SNtUvsvWfASMRp6HASgTPA"></i></span>
+        <span data-page-node-id="bs7ICCCTrDJyuoTi18dRFy" class="brand-text"><strong data-page-node-id="lHjE8qrjeSKSCFBl4s27bV">六星软件</strong><small data-page-node-id="LFVMF3GgjKfPN5xmSXojlB" lang="en">SIX-STAR SOFTWARE</small></span>
+      </a>
+      <div data-page-node-id="kx0Vqg0gzNL2u06gjm2bvo" class="footer-links">
+        <a data-page-node-id="oBdHTMfoUFsCCtyeYcqpK3" href="https://www.nasa.gov/?p=414339">首屏图片来源 NASA <span data-page-node-id="p7pDxH6U9ImjBPcQ0KnZQ8" aria-hidden="true">&nbsp;↗</span></a>
+        <a data-page-node-id="Ne4U49qnwNBtPSlv03E6qZ" href="#top">回到顶部 <span data-page-node-id="e3zM9tHHsbahhNOwf0mYwG" aria-hidden="true">&nbsp;↑</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog data-page-node-id="Kq3GtBZv8iVipGmg0YSJW9" class="product-dialog" id="product-dialog" aria-labelledby="dialog-title">
+    <div data-page-node-id="RziMfNZoFiUwXKXZkAHK7G" class="dialog-panel">
+      <div data-page-node-id="sGwlRuRgonFTOjB3lCEqAU" class="dialog-header">
+        <h2 data-page-node-id="utUyJrYC59yjXMXKLJoNv4" id="dialog-title"></h2>
+        <form data-page-node-id="Xjnmifp2uzRMdHCnVV878V" method="dialog"><button data-page-node-id="UNGbmW5C2YT9iOcyksEFwV" class="dialog-close" type="submit" aria-label="关闭产品详情" autofocus="">×</button></form>
+      </div>
+      <p data-page-node-id="LrsPYhtQO6EMrfvrNhP1pN" class="dialog-role"></p>
+      <div data-page-node-id="V7TdTg46qWjnUqaeahSqvs" class="dialog-content"></div>
+    </div>
+  </dialog>
+
+  <script data-page-node-id="e6J0Zzmi6z55PBT2UuTffA" data-pnid-children="xj5hB5Gyf6oy5FAzH2UUr0">
+    const productDialog = document.querySelector('#product-dialog');
+    if (typeof productDialog.showModal === 'function') {
+      const dialogTitle = productDialog.querySelector('#dialog-title');
+      const dialogRole = productDialog.querySelector('.dialog-role');
+      const dialogContent = productDialog.querySelector('.dialog-content');
+      let activeTrigger;
+
+      for (const product of document.querySelectorAll('.product')) {
+        const productName = product.querySelector('h3').textContent;
+        const detail = product.querySelector('.product-detail');
+        const fallback = product.querySelector('.product-more');
+        const trigger = document.createElement('button');
+        trigger.type = 'button';
+        trigger.className = 'product-trigger';
+        trigger.setAttribute('aria-label', `查看${productName}详情`);
+        trigger.setAttribute('aria-haspopup', 'dialog');
+        trigger.setAttribute('aria-controls', productDialog.id);
+        trigger.replaceChildren(...fallback.querySelector('summary').childNodes);
+        fallback.replaceWith(trigger);
+        trigger.addEventListener('click', () => {
+          activeTrigger = trigger;
+          dialogTitle.textContent = productName;
+          dialogRole.textContent = product.querySelector('.product-role').textContent;
+          dialogContent.replaceChildren(detail);
+          productDialog.showModal();
+        });
+      }
+      productDialog.addEventListener('click', (event) => {
+        if (event.target === productDialog) productDialog.close();
+      });
+      productDialog.addEventListener('close', () => activeTrigger?.focus({ preventScroll: true }));
+    }
+
+    const mobileNav = document.querySelector('.mobile-nav');
+    mobileNav.addEventListener('click', (event) => {
+      const link = event.target.closest('a');
+      if (!link || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      mobileNav.open = false;
+      const target = document.querySelector(link.hash === '#top' ? '#site-header' : link.hash);
+      target?.focus({ preventScroll: true });
+    });
+    mobileNav.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && mobileNav.open) {
+        mobileNav.open = false;
+        mobileNav.querySelector('summary').focus();
+      }
+    });
+    document.addEventListener('click', (event) => {
+      if (mobileNav.open && !mobileNav.contains(event.target)) mobileNav.open = false;
+    });
+  </script>
+
+
+</body></html>
